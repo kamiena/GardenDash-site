@@ -156,7 +156,7 @@ h1.t{margin-top:8px}
 .course .dev{position:absolute;right:14px;top:calc(100*var(--u))}
 .eels{position:absolute;inset:0;overflow:hidden;pointer-events:none;bottom:calc(26*var(--u))}
 .eels img{position:absolute;bottom:0;max-width:none;animation:peek 7s cubic-bezier(.3,1.3,.5,1) infinite}
-.e1{width:calc(150*var(--u));right:calc(520*var(--u))}.e2{width:calc(130*var(--u));right:calc(640*var(--u));animation-delay:-2.4s!important}.e3{width:calc(110*var(--u));right:calc(30*var(--u));animation-delay:-4s!important}.e4{width:calc(140*var(--u));right:calc(405*var(--u));animation-delay:-5.3s!important}
+.e1{width:calc(140*var(--u));right:calc(332*var(--u))}.e2{width:calc(130*var(--u));right:calc(226*var(--u));animation-delay:-2.4s!important}.e3{width:calc(110*var(--u));right:calc(14*var(--u));animation-delay:-4s!important}.e4{width:calc(140*var(--u));right:calc(116*var(--u));animation-delay:-5.3s!important}
 @keyframes peek{0%,12%{transform:translateY(85%)}20%{transform:translateY(8%)}26%,70%{transform:translateY(16%)}48%{transform:translateY(12%) rotate(3deg)}82%,100%{transform:translateY(85%)}}
 .bubs{position:absolute;inset:0;overflow:hidden}.bub{position:absolute;bottom:12%;width:calc(var(--s)*1.6px);aspect-ratio:1;border-radius:50%;border:4px solid rgba(221,247,255,.9);box-shadow:2px 3px 4px rgba(4,12,70,.4);animation:rise var(--t) linear var(--d) infinite;opacity:0}
 @keyframes rise{0%{transform:translate(0,0);opacity:0}10%{opacity:1}50%{transform:translate(14px,-34vw)}85%{opacity:.9}100%{transform:translate(-8px,-62vw);opacity:0}}
