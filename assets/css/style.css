@@ -154,6 +154,7 @@ h1.t{margin-top:8px}
 .course .tag{margin-top:6px}
 .tag{display:table;margin-left:10px;padding:9px 26px;border-radius:14px;background-color:#FFFDF6;color:var(--ink);font-weight:800;font-size:clamp(16px,1.5vw,20px);line-height:1.6;box-shadow:var(--lift);transform:rotate(-1deg)}
 .course .dev{position:absolute;right:14px;top:calc(100*var(--u))}
+.news time{white-space:nowrap;flex:none}
 .eels{position:absolute;inset:0;overflow:hidden;pointer-events:none;bottom:calc(26*var(--u))}
 .eels img{position:absolute;bottom:0;max-width:none;animation:peek 7s cubic-bezier(.3,1.3,.5,1) infinite}
 .e1{width:calc(140*var(--u));right:calc(332*var(--u))}.e2{width:calc(130*var(--u));right:calc(226*var(--u));animation-delay:-2.4s!important}.e3{width:calc(110*var(--u));right:calc(14*var(--u));animation-delay:-4s!important}.e4{width:calc(140*var(--u));right:calc(116*var(--u));animation-delay:-5.3s!important}

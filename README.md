@@ -14,7 +14,7 @@ https://gardendash.kamiena.com/
 | 文章 | `index.html`（トップ）・`how.html`（遊び方） |
 | お知らせ | `index.html` の `id="news"`。`<li>` を上に足す |
 | スクリーンショット | `assets/img/shot/`。同じ名前で上書きする（`名前.webp` = 1600×900、`名前-s.webp` = 800×450） |
-| プレイ動画 | `assets/video/play.mp4`（始まる前の絵は `play.webp`） |
+| プレイ動画 | `assets/video/play.mp4`（45秒。音はBGM「Adorable」（SHUNTA）だけで、効果音・声なし。始まる前の絵は `play.webp`。入れかえたら index.html の `?v=` を上げる） |
 | 背景で動く短い動画 | `assets/video/`（音なし）と、同じ名前の `.webp`（動かないときの絵）。`c1`・`c4`・`c5`・`c6` がコース |
 | 紙の絵・わく・題字 | `assets/img/paper/`・`assets/img/title/`。題字は絵なので、名前を変えるときは作り直す |
 | 色・形 | `assets/css/style.css` |
