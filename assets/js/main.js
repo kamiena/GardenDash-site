@@ -38,7 +38,7 @@
   } else pops.forEach(function (p) { p.classList.add('on'); });
 
   /* さかい目などの紙の絵は、ページが開いたあとに先に読んでおく（あとから急に出ないように） */
-  addEventListener('load', function () { $$('.dv img, .ct, .cb, .t img, .win .rim, .eels img').forEach(function (i) { i.loading = 'eager'; }); });
+  addEventListener('load', function () { $$('img[src*="/paper/"], img[src*="/title/"]').forEach(function (i) { i.loading = 'eager'; }); });
 
   /* 絵を大きく見る */
   var viewer = d.getElementById('viewer'), big = viewer.querySelector('img');
