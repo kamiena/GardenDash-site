@@ -1,0 +1,5 @@
+# 手元だけに置くもの（前の版・案・作るための道具）
+/archive/
+__pycache__/
+.claude/
+Thumbs.db
