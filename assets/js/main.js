@@ -41,12 +41,12 @@
   addEventListener('load', function () { $$('img[src*="/paper/"], img[src*="/title/"]').forEach(function (i) { i.loading = 'eager'; }); });
 
   /* 絵を大きく見る */
-  var viewer = d.getElementById('viewer'), big = viewer.querySelector('img');
+  var viewer = d.getElementById('viewer'), big = viewer && viewer.querySelector('img');
   d.addEventListener('click', function (e) {
-    var b = e.target.closest('.zoom'); if (!b || !viewer.showModal) return;
+    var b = e.target.closest('.zoom'); if (!b || !viewer || !viewer.showModal) return;
     big.src = b.dataset.full; big.alt = b.querySelector('img').alt; viewer.showModal();
   });
-  viewer.addEventListener('click', function (e) { if (e.target === viewer || e.target.closest('button')) viewer.close(); });
+  if (viewer) viewer.addEventListener('click', function (e) { if (e.target === viewer || e.target.closest('button')) viewer.close(); });
 
   /* キービジュアル：マウスにあわせて、紙の層が少しずれる */
   var kv = $('.kv'), hero = $('.hero');

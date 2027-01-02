@@ -12,7 +12,7 @@ https://gardendash.kamiena.com/
 | 直したいもの | 場所 |
 |---|---|
 | 文章 | `index.html`（トップ）・`how.html`（遊び方） |
-| お知らせ | `index.html` の `id="news"`。`<li>` を上に足す |
+| お知らせ | `news/日付-名前.html` が1記事。今ある記事をコピーして中身を変え、①`news/index.html` の一覧 ②`index.html` の `id="news"`（新しい3つだけ） ③`sitemap.xml` の3か所に足す |
 | スクリーンショット | `assets/img/shot/`。同じ名前で上書きする（`名前.webp` = 1600×900、`名前-s.webp` = 800×450） |
 | プレイ動画 | `assets/video/play.mp4`（45秒。音はBGM「Adorable」（SHUNTA）だけで、効果音・声なし。始まる前の絵は `play.webp`。入れかえたら index.html の `?v=` を上げる） |
 | 背景で動く短い動画 | `assets/video/`（音なし）と、同じ名前の `.webp`（動かないときの絵）。`c1`・`c4`・`c5`・`c6` がコース |
@@ -22,7 +22,7 @@ https://gardendash.kamiena.com/
 | 書体 | `python tools/make_fonts.py`（文章を大きく変えたあとに動かすと軽くなる。動かさなくても表示はくずれない） |
 
 ## コースの名前（正式）
-はじめてのサーキット／ぴょんぴょんバネ遺跡／星降る港／ひょっこりアナゴの海
+はじめてのサーキット／ぴょんぴょんバネ遺跡／星降る港／ひょっこり！ちんあなご村（2027-01-02 にゲームの今の名前に合わせた。コースの説明文もゲームと同じ文。「ちんあなご」はひらがなで、コース名の外では「」を付ける）
 
 ## 検索
 2027-01-02 から検索に出している。ページを足したり大きく直したりしたら、`sitemap.xml` の `<loc>` と `<lastmod>` も直す。Google のゲーム情報（構造化データ）は `index.html` の `application/ld+json`。製品情報を変えたら、ここも合わせる。

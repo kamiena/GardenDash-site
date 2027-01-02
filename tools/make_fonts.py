@@ -1,6 +1,6 @@
 """サイトの文字（丸ゴシック Rounded M+ 1c）を、軽い形に作り直す道具。
 使い方: python tools/make_fonts.py   （fonttools と brotli が必要）
-index.html と how.html で使っている字だけを rmp-*.woff2 に、残りの字を rmp-*-rest.woff2 に分ける。
+index.html・how.html・news/ で使っている字だけを rmp-*.woff2 に、残りの字を rmp-*-rest.woff2 に分ける。
 文章を直したあとに動かさなくても、残りの字のほうが自動で読みこまれるので、表示はくずれない。"""
 import html, os, pathlib, re
 from fontTools import subset
@@ -8,7 +8,7 @@ from fontTools.ttLib import TTFont
 root = pathlib.Path(__file__).resolve().parent.parent
 fonts = next(d for d in (pathlib.Path("C:/Windows/Fonts"), pathlib.Path(os.environ["LOCALAPPDATA"]) / "Microsoft/Windows/Fonts") if (d / "rounded-mplus-1c-medium.ttf").exists())
 out = root / "assets/fonts"
-text = html.unescape(re.sub(r"<!--.*?-->", "", "".join((root / p).read_text("utf-8") for p in ("index.html", "how.html")), flags=re.S))
+text = html.unescape(re.sub(r"<!--.*?-->", "", "".join(p.read_text("utf-8") for p in [root / "index.html", root / "how.html", *sorted((root / "news").glob("*.html"))]), flags=re.S))
 used = {ord(c) for c in text if c > " "} | set(range(0x20, 0x7F)) | set(range(0x3041, 0x30FF))
 jis = set()
 for a in range(0xA1, 0xFF):
