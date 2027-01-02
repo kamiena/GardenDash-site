@@ -24,8 +24,8 @@ https://gardendash.kamiena.com/
 ## コースの名前（正式）
 はじめてのサーキット／ぴょんぴょんバネ遺跡／星降る港／ひょっこりアナゴの海
 
-## 検索に出すとき
-まだ検索に出さない設定。出してよくなったら `index.html` と `how.html` の `noindex` の行を消し、`sitemap.xml` を足す。
+## 検索
+2027-01-02 から検索に出している。ページを足したり大きく直したりしたら、`sitemap.xml` の `<loc>` と `<lastmod>` も直す。Google のゲーム情報（構造化データ）は `index.html` の `application/ld+json`。製品情報を変えたら、ここも合わせる。
 
 ## 書体
 - 本文：Rounded M+ 1c（自家製 Rounded M+）。もとの M+ FONTS は自由に使える書体。
